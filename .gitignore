@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Environment – keep secrets local, share the template
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+target/
+
+# Test output
+test-results/
+test-report/
+reports/
+playwright-report/
+playwright/.cache/
+allure-results/
+allure-report/
+@rerun.txt
+junit.xml
+results.json
+
+# Logs
+*.log
+npm-debug.log*

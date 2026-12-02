@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Assertion failures",
+    "matchedStatuses": [
+      "failed"
+    ],
+    "messageRegex": ".*(expect|Expected|toBe|toEqual|toHave).*"
+  },
+  {
+    "name": "Timeouts",
+    "matchedStatuses": [
+      "failed",
+      "broken"
+    ],
+    "messageRegex": ".*(Timeout|timed out).*"
+  },
+  {
+    "name": "API errors",
+    "matchedStatuses": [
+      "failed",
+      "broken"
+    ],
+    "messageRegex": ".*(status code|4\\d\\d|5\\d\\d|ECONNREFUSED).*"
+  },
+  {
+    "name": "Framework / hook errors",
+    "matchedStatuses": [
+      "broken"
+    ],
+    "messageRegex": ".*(TypeError|ReferenceError|is not a function|is not iterable).*"
+  }
+]

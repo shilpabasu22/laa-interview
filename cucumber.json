@@ -1,0 +1,25 @@
+{
+  "default": {
+    "formatOptions": {
+      "snippetInterface": "async-await",
+      "resultsDir": "test-results/allure-results"
+    },
+    "paths": [
+      "src/test/features/**/*.feature"
+    ],
+    "require": [
+      "src/test/steps/**/*.ts",
+      "src/test/util/**/*.ts",
+      "src/test/support/**/*.ts"
+    ],
+    "requireModule": ["tsx/cjs"],
+    "format": [
+      "progress",
+      "html:reports/cucumber-report.html",
+      "json:reports/cucumber-report.json",
+      "allure-cucumberjs/reporter:reports/allure-log.txt",
+      "rerun:@rerun.txt"
+    ],
+    "dryRun": false
+  }
+}

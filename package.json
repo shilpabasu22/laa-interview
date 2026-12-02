@@ -1,0 +1,39 @@
+{
+  "name": "laa_playwright",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/shilpabasu22/laa-interview#readme",
+  "bugs": {
+    "url": "https://github.com/shilpabasu22/laa-interview/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shilpabasu22/laa-interview.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "pretest": "rimraf test-results/allure-results",
+    "test": "cucumber-js",
+    "test:api": "cucumber-js --tags @api",
+    "test:ui": "cucumber-js --tags @ui",
+    "allure:env": "node scripts/generate-allure-environment.mjs",
+    "allure:report": "npm run allure:env && node scripts/copy-allure-static-files.mjs && allure generate test-results/allure-results --clean -o test-report/allure-report",
+    "allure:open": "allure open test-report/allure-report"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@cucumber/pretty-formatter": "^4.3.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure-commandline": "^2.46.2",
+    "allure-cucumberjs": "^3.15.0",
+    "dotenv": "^18.0.10",
+    "prettier": "^3.10.1",
+    "rimraf": "^6.1.4",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
